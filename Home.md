@@ -119,3 +119,34 @@ depending on the type of reads:
 
 ---
 
+## 5. Time Plan and Checkpoints
+
+Each checkpoint includes both running the software 
+AND analysing and interpreting the results, as 
+result interpretation can be a significant time 
+bottleneck.
+
+| Date | Hours | Checkpoint | Tasks | Result Analysis |
+|------|-------|-----------|-------|----------------|
+| Apr 10 | 4h | Project plan | Submit plan. Set up UPPMAX folders. Locate data on ENA. | Review folder structure |
+| Apr 15-16 | 4+4h | Genome assembly | Run FastQC on Illumina reads. Run Trimmomatic. Start Canu assembly on PacBio reads. | Check FastQC reports for quality issues. Verify assembly completed. |
+| Apr 21 | 4h | Assembly evaluation | Run QUAST. Run BLAST + ACT synteny comparison. | Interpret N50, contig number, total length. Compare to paper values. Visualise synteny plot. |
+| Apr 28 | 4h | Annotation | Complete Prokka annotation. Start eggNOGmapper (extra, overnight batch job). | Check number of predicted genes, tRNA, rRNA. Compare to paper (3,095 CDS expected). |
+| May 8 | 4h | RNA trimming | Run FastQC on raw RNA reads. Run Trimmomatic on all 6 RNA samples. Run FastQC after trimming. | Compare FastQC reports before and after trimming. Confirm adapter removal and quality improvement. |
+| May 11 | 4h | RNA mapping | Run BWA to align all 6 RNA samples to assembled genome. Process BAM files with SAMtools. | Check mapping rates — expect >80% of reads mapping. Investigate any samples with low mapping. |
+| May 13 | 4h | Read counting | Run HTSeq on all 6 BAM files (submit as overnight batch job if needed). | Check count tables. Verify counts are reasonable across samples. |
+| May 19 | 4h | DE analysis | Run DESeq2 in R. Generate results tables and plots. | Identify significantly differentially expressed genes. Compare to paper findings (expect ~860 DEGs). Look for nucleotide biosynthesis genes (purD, purH, purL). |
+| May 22 | 4h | Wiki complete | Polish GitHub wiki. Upload all code. Write biological interpretations. | Final review of all results and conclusions. |
+| May 26 | 7h | Presentation | 10 min presentation + 5 min discussion. | — |
+
+### Key Time Bottlenecks
+
+| Analysis | Running time | Result analysis time | Action |
+|----------|-------------|---------------------|--------|
+| Trimmomatic | ~50 min per file (6 files) | ~30 min | Submit early, analyse FastQC reports carefully |
+| HTSeq | 2-7h per sample | ~30 min | Submit as overnight batch job |
+| eggNOGmapper | ~13h | ~1h | Submit as overnight batch job |
+| DESeq2 | few min to run | ~2-3h | Allow extra time for interpreting hundreds of DEGs |
+| ACT synteny | <1 min to run | ~1h | Visualisation and interpretation takes time |
+
+---
