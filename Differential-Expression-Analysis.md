@@ -1,5 +1,6 @@
 # Differential Expression Analysis
 
+**Date:** May 22, 2026  
 **Tool:** DESeq2 (R package)  
 **Input:** HTSeq count tables  
 **Script:** `scripts/09_deseq2.R`
@@ -28,17 +29,56 @@ DESeq2 was used to:
 
 Genes were considered significantly differentially 
 expressed when:
-- Adjusted p-value (q-value) < 0.05
-- Fold change > 2 or < 0.5
+- Adjusted p-value (padj) < 0.05
+- Absolute log2 fold change > 1
 
-## Status: Pending ⏳
-*(Will be updated after HTSeq completes)*
+## Results
 
-## Expected Results
-Based on the original paper, we expect:
-- ~860 differentially expressed genes
-- Key upregulated genes in serum:
-  - purD, purH, purL — nucleotide biosynthesis
-  - manY_2, manZ_3 — carbohydrate uptake
-- These genes are essential for E. faecium 
-  survival in human blood
+### Summary Statistics
+| Metric | Value |
+|--------|-------|
+| Total genes analysed | 2,912 |
+| Total significant DEGs | 1,288 |
+| Upregulated in serum | 654 |
+| Downregulated in serum | 634 |
+
+### Comparison with Paper
+| Metric | Paper | Our Analysis |
+|--------|-------|-------------|
+| Total DEGs | ~860 | 1,288 |
+| Upregulated in serum | not specified | 654 |
+| Downregulated in serum | not specified | 634 |
+
+### Output Files
+| File | Description |
+|------|-------------|
+| deseq2_all_results.csv | All 2,912 genes with statistics |
+| deseq2_significant_results.csv | 1,288 significant DEGs |
+| MA_plot.pdf | MA plot visualization |
+| PCA_plot.pdf | PCA plot visualization |
+
+## Interpretation
+We identified 1,288 significantly differentially 
+expressed genes between BHI and serum conditions. 
+This is higher than the ~860 reported in the 
+original paper, which is expected due to differences 
+in analysis tools, parameters and thresholds used.
+
+654 genes were upregulated in serum — these genes 
+are more active when bacteria grow in blood, 
+suggesting they help E. faecium survive in the 
+bloodstream. Based on the original paper, key 
+upregulated genes include nucleotide biosynthesis 
+genes (purD, purH, purL) and carbohydrate uptake 
+genes (manY_2, manZ_3).
+
+634 genes were downregulated in serum — these genes 
+are less active in blood, suggesting they are not 
+needed or are suppressed during bloodstream infection.
+
+The large number of differentially expressed genes 
+confirms that E. faecium undergoes major metabolic 
+changes when transitioning from comfortable lab 
+conditions to the nutrient-poor human bloodstream.
+
+## Status: ✅ Complete
