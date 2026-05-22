@@ -150,3 +150,50 @@ bottleneck.
 | ACT synteny | <1 min to run | ~1h | Visualisation and interpretation takes time |
 
 ---
+
+## 6. Project Organisation Plan
+
+All analyses are stored in `/home/yesi4977/genome_analyses/` on UPPMAX.
+
+### Directory Structure
+
+```
+genome_analyses/
+├── analyses/
+│   ├── 01_quality_control/
+│   ├── 02_genome_assembly/
+│   ├── 03_assembly_evaluation/
+│   ├── 04_annotation/
+│   ├── 05_RNA_quality_control/
+│   ├── 06_RNA_mapping/
+│   ├── 07_read_counting/
+│   ├── 08_differential_expression/
+│   └── 09_extra/
+├── code/
+├── data/
+│   ├── metadata/
+│   ├── raw_data/
+│   │   ├── illumina/
+│   │   ├── nanopore/
+│   │   └── pacbio/
+│   └── trimmed_data/
+└── logs/
+```
+
+### Data Management Rules
+- Raw data stored in shared course folder — never copied
+- Soft links created to raw data files
+- All scripts saved in `code/` folder and pushed to GitHub
+- SLURM logs saved in `logs/` folder
+
+### Sample Metadata
+Stored in `data/metadata/sample_information.csv`
+
+| SRA_ID | Condition | Replicate | Seq_type | Paired |
+|--------|-----------|-----------|----------|--------|
+| ERR1797972 | BHI | rep1 | RNA-seq | yes |
+| ERR1797973 | BHI | rep2 | RNA-seq | yes |
+| ERR1797974 | BHI | rep3 | RNA-seq | yes |
+| ERR1797969 | serum | rep1 | RNA-seq | yes |
+| ERR1797970 | serum | rep2 | RNA-seq | yes |
+| ERR1797971 | serum | rep3 | RNA-seq | yes |
