@@ -45,4 +45,4 @@ DOI: 10.1186/s12864-017-4299-9
 | 5 | Trimming | Trimmomatic | ✅ Done |
 | 6 | RNA Mapping | BWA | ✅ Done |
 | 7 | Read Counting | HTSeq | ✅ Done |
-| 8 | Differential Expression | DESeq2 | ⏳ Installing R package |
+| 8 | Differential Expression | DESeq2 | ✅ Done |
