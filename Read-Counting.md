@@ -32,21 +32,31 @@ sequences before running HTSeq.
 
 ## Results
 
-### Output Files
-| File | Description |
-|------|-------------|
-| ERR1797969_counts.txt | Serum rep1 counts |
-| ERR1797970_counts.txt | Serum rep2 counts |
-| ERR1797971_counts.txt | Serum rep3 counts |
-| ERR1797972_counts.txt | BHI rep1 counts |
-| ERR1797973_counts.txt | BHI rep2 counts |
-| ERR1797974_counts.txt | BHI rep3 counts |
+### Count File Summary
+| Sample | Condition | File | Size |
+|--------|-----------|------|------|
+| ERR1797969 | Serum rep1 | ERR1797969_counts.txt | 58K |
+| ERR1797970 | Serum rep2 | ERR1797970_counts.txt | 59K |
+| ERR1797971 | Serum rep3 | ERR1797971_counts.txt | 58K |
+| ERR1797972 | BHI rep1 | ERR1797972_counts.txt | 58K |
+| ERR1797973 | BHI rep2 | ERR1797973_counts.txt | 58K |
+| ERR1797974 | BHI rep3 | ERR1797974_counts.txt | 58K |
 
-### Status
-*(Results to be updated when HTSeq completes)*
+### Example Count Data (ERR1797969 — Serum rep1)
+| Gene ID | Read Count |
+|---------|-----------|
+| AENJPLPP_00001 | 73 |
+| AENJPLPP_00003 | 686 |
+| AENJPLPP_00005 | 1,078 |
+| AENJPLPP_00010 | 12,074 |
+| AENJPLPP_00016 | 18,616 |
 
-## Next Step
-Count tables will be used as input for DESeq2 
-differential expression analysis to identify 
-genes that are significantly more or less active 
-in serum compared to BHI.
+### Interpretation
+Count files contain read counts for each gene 
+across all 6 samples. High counts indicate highly 
+expressed genes. For example AENJPLPP_00016 has 
+18,616 reads in serum rep1 — indicating very high 
+expression. These count tables will be used as 
+input for DESeq2 differential expression analysis.
+
+### Status: ✅ Complete
