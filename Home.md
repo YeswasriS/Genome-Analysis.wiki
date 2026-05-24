@@ -34,6 +34,7 @@ DOI: 10.1186/s12864-017-4299-9
 - [Read Counting](Read-Counting)
 - [Differential Expression Analysis](Differential-Expression-Analysis)
 - [Biological Interpretations](Biological-Interpretations)
+- [Extra Analyses](Extra-Analyses)
 
 ## Analysis Summary
 | Step | Analysis | Tool | Status |
