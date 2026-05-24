@@ -46,3 +46,5 @@ DOI: 10.1186/s12864-017-4299-9
 | 6 | RNA Mapping | BWA | ✅ Done |
 | 7 | Read Counting | HTSeq | ✅ Done |
 | 8 | Differential Expression | DESeq2 | ✅ Done |
+| 9 | Antibiotic Resistance | ResFinder | ✅ Done |
+| 10 | SNP Calling | BCFtools | ✅ Done |
