@@ -25,17 +25,17 @@ the quality of all 12 raw RNA-seq files.
 ### Results Summary
 | Check | Status | Action |
 |-------|--------|--------|
-| Basic Statistics | ✅ PASS | None |
-| Per base sequence quality | ✅ PASS | None |
-| Per tile sequence quality | ✅ PASS | None |
-| Per sequence quality scores | ✅ PASS | None |
-| Per base sequence content | ❌ FAIL | Normal for RNA-seq |
-| Per sequence GC content | ✅ PASS | None |
-| Per base N content | ✅ PASS | None |
-| Sequence length distribution | ✅ PASS | None |
-| Sequence duplication levels | ❌ FAIL | Normal for RNA-seq |
-| Overrepresented sequences | ⚠️ WARN | Likely highly expressed genes |
-| Adapter content | ❌ FAIL | Removed by Trimmomatic |
+| Basic Statistics | PASS | None |
+| Per base sequence quality | PASS | None |
+| Per tile sequence quality | PASS | None |
+| Per sequence quality scores | PASS | None |
+| Per base sequence content | FAIL | Normal for RNA-seq |
+| Per sequence GC content | PASS | None |
+| Per base N content | PASS | None |
+| Sequence length distribution | PASS | None |
+| Sequence duplication levels | FAIL | Normal for RNA-seq |
+| Overrepresented sequences | WARN | Likely highly expressed genes |
+| Adapter content | FAIL | Removed by Trimmomatic |
 
 ### Key Statistics
 - Total sequences per sample: ~27 million reads
