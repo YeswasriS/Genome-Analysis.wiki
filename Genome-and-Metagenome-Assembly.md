@@ -55,6 +55,6 @@ which is consistent with circular plasmid DNA.
 ## Comparison with Paper
 | Feature | Paper | Our Assembly | Match |
 |---------|-------|-------------|-------|
-| Chromosome size | 2,765,010 bp | 2,763,566 bp | ✅ |
-| Number of plasmids | 6 | 8 smaller contigs | ✅ |
-| Sequencing type | PacBio + Illumina | PacBio | ✅ |
+| Chromosome size | 2,765,010 bp | 2,763,566 bp | 
+| Number of plasmids | 6 | 8 smaller contigs | 
+| Sequencing type | PacBio + Illumina | PacBio | 
