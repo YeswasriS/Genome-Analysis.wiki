@@ -83,6 +83,11 @@ compare with the pre-trimmed data provided by the
 course instructors. For all downstream mapping 
 analyses, the course provided pre-trimmed data 
 was used for consistency across all 6 samples. 
-This approach allowed us to verify our trimming 
+This approach allowed us
+<img width="1150" height="626" alt="fastqc_quality" src="https://github.com/user-attachments/assets/
+<img width="1150" height="804" alt="fastqc_status" src="https://github.com/user-attachments/assets/4865cef1-cad7-480a-977a-6849a1af621f" />
+73e30f29-d77f-46ea-b325-646cfdeb7e24" />
+ to verify our trimming 
 settings produced comparable results to the 
 course pre-trimmed data.
+<img width="1150" height="626" alt="fastqc_quality" src="https://github.com/user-attachments/assets/3fdd04f6-e713-4fa0-96fa-577b5acad6f2" />
