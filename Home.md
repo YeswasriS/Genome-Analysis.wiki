@@ -35,14 +35,14 @@ DOI: 10.1186/s12864-017-4299-9
 
 | Step | Analysis | Tool | Status |
 |------|----------|------|--------|
-| 1 | Genome Assembly | Canu | ✅ Done |
-| 2 | Assembly Evaluation | QUAST | ✅ Done |
-| 3 | Annotation | Prokka | ✅ Done |
-| 4 | RNA QC | FastQC | ✅ Done |
-| 5 | Trimming | Trimmomatic | ✅ Done |
-| 6 | Synteny Comparison | BLAST+ | ✅ Done |
-| 7 | RNA Mapping | BWA | ✅ Done |
-| 8 | Read Counting | HTSeq | ✅ Done |
-| 9 | Differential Expression | DESeq2 | ✅ Done |
-| 10 | Antibiotic Resistance | ResFinder | ✅ Done |
-| 11 | SNP Calling | BCFtools | ✅ Done |
+| 1 | Genome Assembly | Canu | Done |
+| 2 | Assembly Evaluation | QUAST | Done |
+| 3 | Annotation | Prokka |  Done |
+| 4 | RNA QC | FastQC | Done |
+| 5 | Trimming | Trimmomatic |  Done |
+| 6 | Synteny Comparison | BLAST+ |  Done |
+| 7 | RNA Mapping | BWA |  Done |
+| 8 | Read Counting | HTSeq |  Done |
+| 9 | Differential Expression | DESeq2 |  Done |
+| 10 | Antibiotic Resistance | ResFinder |  Done |
+| 11 | SNP Calling | BCFtools | Done |
