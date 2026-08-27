@@ -29,9 +29,9 @@ studied a vancomycin-resistant E. faecium strain.
 ### Comparison with Paper
 | Gene | Paper | ResFinder | Match |
 |------|-------|-----------|-------|
-| vanA (VanHAX) | Found on plasmid pE745-2 | ✅ Found | ✅ |
-| msrC | Macrolide resistance | ✅ Found | ✅ |
-| pbp5 | Beta-lactam resistance | ✅ Found | ✅ |
+| vanA (VanHAX) | Found on plasmid pE745-2 | Found | 
+| msrC | Macrolide resistance | Found | 
+| pbp5 | Beta-lactam resistance |  Found | 
 
 ### Interpretation
 ResFinder confirmed all antibiotic resistance genes 
@@ -87,4 +87,3 @@ should be used instead of RNA-seq reads. This
 would provide uniform coverage across the entire 
 genome, allowing reliable variant detection.
 
-### Status: ✅ Complete
