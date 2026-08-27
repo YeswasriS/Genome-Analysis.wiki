@@ -56,5 +56,3 @@ Count files contain read counts for each gene across all 6 samples. Higher count
 **Important note on read counts and expression levels:** Raw HTSeq counts are not a direct measure of expression level between different genes. Longer genes naturally attract more reads simply because they present a larger target for sequencing reads to land on — a longer gene will accumulate more counts than a shorter gene even if both are expressed at the same level. Therefore, raw counts cannot be directly compared between different genes within the same sample. However, because gene length is constant across conditions, it cancels out when comparing the same gene between BHI and serum — which is exactly what DESeq2 does in the differential expression analysis. For within-sample comparisons between genes, length-normalised units such as TPM (Transcripts Per Million) would be required instead.
 
 These count tables were used as input for DESeq2 differential expression analysis.
-
-## Status: ✅ Complete
