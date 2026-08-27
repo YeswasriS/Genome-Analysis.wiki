@@ -25,11 +25,11 @@ Prokka was run with the following parameters:
 ### Annotation Summary
 | Feature | Count | Expected | Status |
 |---------|-------|---------|--------|
-| CDS (protein genes) | 3,118 | 3,095 (paper) | ✅ |
-| tRNA genes | 70 | ~60-80 | ✅ |
-| rRNA genes | 6 | 6 | ✅ Perfect |
-| tmRNA | 1 | 1 | ✅ Perfect |
-| Total bases | 3,135,564 bp | ~3.1 Mbp | ✅ |
+| CDS (protein genes) | 3,118 | 3,095 (paper) | done |
+| tRNA genes | 70 | ~60-80 | done |
+| rRNA genes | 6 | 6 |  done |
+| tmRNA | 1 | 1 | done |
+| Total bases | 3,135,564 bp | ~3.1 Mbp | done |
 
 ### Output Files
 | File | Description |
