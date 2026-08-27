@@ -52,4 +52,4 @@ The comparison file (`assembly_vs_ref.crunch`) has been generated for visualisat
 | GCA_000250945.1_ASM25094v1_genomic.fna | Reference genome |
 | refdb.* | BLAST database files |
 
-## Status: ✅ Complete 
+ 
