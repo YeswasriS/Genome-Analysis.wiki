@@ -22,13 +22,13 @@ assembly quality metrics.
 ### QUAST Statistics
 | Metric | Value | Expected | Status |
 |--------|-------|---------|--------|
-| Total contigs | 9 | ~7 | ✅ |
-| Largest contig | 2,763,566 bp | 2,765,010 bp | ✅ |
-| Total length | 3,135,564 bp | ~3.1 Mbp | ✅ |
-| N50 | 2,763,566 bp | High | ✅ Perfect |
-| L50 | 1 | Low | ✅ Perfect |
-| GC content | 37.79% | ~37-38% | ✅ |
-| Assembly gaps (N's) | 0 | 0 | ✅ Perfect |
+| Total contigs | 9 | ~7 | done |
+| Largest contig | 2,763,566 bp | 2,765,010 bp | done |
+| Total length | 3,135,564 bp | ~3.1 Mbp | done |
+| N50 | 2,763,566 bp | High | done |
+| L50 | 1 | Low | done |
+| GC content | 37.79% | ~37-38% | done |
+| Assembly gaps (N's) | 0 | 0 | done |
 
 ## Interpretation
 
@@ -53,9 +53,9 @@ assembly represents the correct organism.
 ### Comparison with Paper
 | Feature | Paper | Our Assembly | Match |
 |---------|-------|-------------|-------|
-| Chromosome size | 2,765,010 bp | 2,763,566 bp | ✅ |
-| GC content | ~38% | 37.79% | ✅ |
-| Assembly gaps | 0 | 0 | ✅ |
+| Chromosome size | 2,765,010 bp | 2,763,566 bp | done |
+| GC content | ~38% | 37.79% | done |
+| Assembly gaps | 0 | 0 | done |
 
 ## Conclusion
 The assembly is high quality and suitable for 
