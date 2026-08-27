@@ -80,4 +80,3 @@ We identified 1,288 significantly differentially expressed genes between BHI and
 
 The large number of differentially expressed genes confirms that E. faecium undergoes major metabolic changes when transitioning from comfortable lab conditions to the nutrient-poor human bloodstream.
 
-## Status: ✅ Complete
