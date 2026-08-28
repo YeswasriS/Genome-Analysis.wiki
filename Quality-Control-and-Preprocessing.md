@@ -107,9 +107,17 @@ The status heatmap shows results across all 22 samples (raw and trimmed):
 - **Per Base Sequence Quality**: PASS for all samples 
 - **Per Base Sequence Content**: FAIL — expected and normal for RNA-seq data
 - **Sequence Duplication Levels**: FAIL — expected for RNA-seq (highly expressed genes produce many identical reads)
-- **Adapter Content**: The trimmed reads (\_paired) show improved adapter status compared to raw reads, confirming Trimmomatic successfully removed Illumina adapters
+- **Adapter Content**: The trimmed reads (\_paired) show improved adapter status compared to raw reads, confirming Trimmomatic successfully removed Illumina adapters 
 
 ### Conclusion
 
 Trimmomatic successfully improved read quality. All trimmed paired reads maintain high quality scores (Q>30) and adapter contamination has been removed. The remaining failures (per base sequence content, duplication) are expected biological properties of RNA-seq data and are not a quality concern.
+
+### Reports
+
+The full FastQC and MultiQC reports are available in the repository:
+
+- [MultiQC Before/After Trim Report](https://github.com/YeswasriS/Genome-Analysis/blob/main/quality_control/fastqc_trimmed/multiqc_before_after_trim.html)
+- [FastQC Report — ERR1797972 trimmed](https://github.com/YeswasriS/Genome-Analysis/blob/main/quality_control/fastqc_trimmed/ERR1797972_1_paired_fastqc.html)
+- [FastQC Report — ERR1797969 trimmed](https://github.com/YeswasriS/Genome-Analysis/blob/main/quality_control/fastqc_trimmed/ERR1797969_1_paired_fastqc.html)
 
